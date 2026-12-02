@@ -44,3 +44,11 @@ verwahrt nie Gelder, 1 % pro Zahlung, keine Fixkosten, keine Dokumente. Nichts w
 Bestellung angelegt und der Kunde erhält per E-Mail einen Link „Jetzt bezahlen“, der immer eine gültige Blokbay-Zahlungsseite öffnet.
 Erinnerungen, Kulanzzeit, Sperre und Ablauf sind einstellbar. Benötigt die Erweiterung „Blokbay Krypto-Zahlungen“ (gleiche Schlüssel und
 Webhook-URL). Einstellungen am Produkt unter Zusatzfelder > „Crypto subscription“, Übersicht unter Bestellungen > Crypto subscriptions.
+
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid without any payment. Turn it off before you go back to real sales.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
