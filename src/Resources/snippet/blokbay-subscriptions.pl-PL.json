@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Subskrypcje krypto",
+            "empty": "Nie masz jeszcze żadnych subskrypcji krypto."
+        },
+        "col": {
+            "subscription": "Subskrypcja",
+            "status": "Status",
+            "next": "Następna płatność",
+            "actions": "Akcje"
+        },
+        "payments": "Płatności: %done% z %total%",
+        "activeUntil": "Aktywna do %date%",
+        "payNow": "Zapłać teraz",
+        "cancel": "Anuluj",
+        "cancelConfirm": "Anulować tę subskrypcję?",
+        "cannotChange": "Tej subskrypcji nie można zmienić.",
+        "cancelledUntil": "Subskrypcja anulowana. Pozostaje aktywna do %date%.",
+        "cancelled": "Subskrypcja anulowana.",
+        "status": {
+            "pending": "Oczekująca",
+            "active": "Aktywna",
+            "suspended": "Zawieszona",
+            "pending-cancel": "Oczekuje na anulowanie",
+            "cancelled": "Anulowana",
+            "expired": "Wygasła",
+            "ended": "Zakończona"
+        },
+        "period": {
+            "week": "co tydzień",
+            "month": "co miesiąc",
+            "year": "co rok"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Ten link do płatności jest nieprawidłowy.",
+        "createFailed": "Nie udało się utworzyć płatności krypto. Spróbuj ponownie za kilka minut.",
+        "productNote": "Cena regularna jest płacona przy zapisie, a potem raz na okres, przez link do płatności krypto wysłany e-mailem.",
+        "productLength": "Liczba płatności: %count%",
+        "checkoutNote": "Zapłać kryptowalutą (USDT, USDC, ETH, BTC lub SOL). Odnowienia opłacasz przez link wysłany e-mailem: nic nie jest pobierane automatycznie.",
+        "renewal": "Odnowienie",
+        "return": {
+            "paid": "Płatność otrzymana. Dziękujemy!",
+            "pending": "Twoja płatność jest potwierdzana w blockchainie. Może to potrwać kilka minut.",
+            "cancelled": "Płatność nie została zakończona. Możesz zapłacić w dowolnym momencie, korzystając z linku w e-mailu."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Odnowienie twojej subskrypcji: %product%",
+                "title": "Twoja subskrypcja wkrótce się odnowi",
+                "body": "Twoja subskrypcja %product% odnawia się %date%. Kwota: %amount%. Zapłać przyciskiem poniżej w USDT, USDC lub innej kryptowalucie, ze swojego portfela lub z giełdy. Nic nie jest pobierane automatycznie."
+            },
+            "reminder": {
+                "subject": "Przypomnienie: odnowienie %product% do zapłaty",
+                "title": "Twoje odnowienie czeka na płatność",
+                "body": "Termin płatności za odnowienie %product% minął %date%, a płatność jeszcze nie wpłynęła. Kwota: %amount%. Zapłać do %payBy%, aby subskrypcja pozostała aktywna."
+            },
+            "suspended": {
+                "subject": "Twoja subskrypcja jest zawieszona: %product%",
+                "title": "Subskrypcja zawieszona",
+                "body": "Nie otrzymaliśmy płatności za odnowienie, więc twoja subskrypcja %product% jest zawieszona. Zapłać teraz, aby od razu ją wznowić. Bez płatności wygaśnie %date%."
+            },
+            "expired": {
+                "subject": "Twoja subskrypcja wygasła: %product%",
+                "title": "Subskrypcja wygasła",
+                "body": "Twoja subskrypcja %product% wygasła, ponieważ odnowienie nie zostało opłacone. W każdej chwili możesz ją ponownie wykupić w sklepie."
+            },
+            "account": "Swoje subskrypcje możesz zobaczyć i anulować na swoim koncie:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Subskrypcje krypto wymagają konta klienta: zaloguj się lub załóż konto (nie jako gość).",
+        "blokbay-subscription-payment": "Subskrypcje krypto można opłacić tylko w krypto: wybierz metodę płatności krypto."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Subskrypcje krypto wymagają konta klienta: zaloguj się lub załóż konto (nie jako gość).",
+        "blokbay-subscription-payment": "Subskrypcje krypto można opłacić tylko w krypto: wybierz metodę płatności krypto."
+    }
+}

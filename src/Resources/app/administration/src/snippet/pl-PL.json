@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Subskrypcje krypto",
+        "intro": "Przy każdym odnowieniu tworzone jest zamówienie odnowienia, a klient otrzymuje e-mailem link do płatności. Nieopłacone subskrypcje są zawieszane po okresie karencji, a później wygasają.",
+        "empty": "Brak subskrypcji krypto.",
+        "col": {
+            "subscription": "Subskrypcja",
+            "customer": "Klient",
+            "status": "Status",
+            "amount": "Kwota",
+            "next": "Następna płatność",
+            "renewal": "Otwarte odnowienie",
+            "actions": "Akcje"
+        },
+        "payments": "Płatności: {done} z {total}",
+        "untilCancelled": "Do anulowania",
+        "sendLink": "Wyślij teraz link do płatności",
+        "linkSent": "Link do płatności wysłany do klienta.",
+        "cancel": "Anuluj",
+        "cancelConfirm": "Anulować tę subskrypcję?",
+        "cancelled": "Subskrypcja anulowana.",
+        "cannotChange": "Tej subskrypcji nie można zmienić.",
+        "status": {
+            "pending": "Oczekująca",
+            "active": "Aktywna",
+            "suspended": "Zawieszona",
+            "pending-cancel": "Oczekuje na anulowanie",
+            "cancelled": "Anulowana",
+            "expired": "Wygasła",
+            "ended": "Zakończona"
+        },
+        "period": {
+            "week": "co tydzień",
+            "month": "co miesiąc",
+            "year": "co rok"
+        },
+        "error": "Coś poszło nie tak. Spróbuj ponownie.",
+        "refresh": "Odśwież"
+    }
+}

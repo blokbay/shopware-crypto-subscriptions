@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Krypto-Abonnements",
+        "intro": "Bei jeder Verlängerung wird eine Verlängerungsbestellung erstellt und der Kunde erhält den Zahlungslink per E-Mail. Unbezahlte Abonnements werden nach der Kulanzfrist pausiert und laufen später ab.",
+        "empty": "Noch keine Krypto-Abonnements.",
+        "col": {
+            "subscription": "Abonnement",
+            "customer": "Kunde",
+            "status": "Status",
+            "amount": "Betrag",
+            "next": "Nächste Zahlung",
+            "renewal": "Verlängerung öffnen",
+            "actions": "Aktionen"
+        },
+        "payments": "Zahlungen: {done} von {total}",
+        "untilCancelled": "Bis zur Kündigung",
+        "sendLink": "Zahlungslink jetzt senden",
+        "linkSent": "Zahlungslink an den Kunden gesendet.",
+        "cancel": "Kündigen",
+        "cancelConfirm": "Dieses Abonnement kündigen?",
+        "cancelled": "Abonnement gekündigt.",
+        "cannotChange": "Dieses Abonnement kann nicht geändert werden.",
+        "status": {
+            "pending": "Ausstehend",
+            "active": "Aktiv",
+            "suspended": "Pausiert",
+            "pending-cancel": "Kündigung ausstehend",
+            "cancelled": "Gekündigt",
+            "expired": "Abgelaufen",
+            "ended": "Beendet"
+        },
+        "period": {
+            "week": "jede Woche",
+            "month": "jeden Monat",
+            "year": "jedes Jahr"
+        },
+        "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "refresh": "Aktualisieren"
+    }
+}

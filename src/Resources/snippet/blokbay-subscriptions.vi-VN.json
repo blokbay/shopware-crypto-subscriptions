@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Gói đăng ký crypto",
+            "empty": "Bạn chưa có gói đăng ký crypto nào."
+        },
+        "col": {
+            "subscription": "Gói đăng ký",
+            "status": "Trạng thái",
+            "next": "Thanh toán tiếp theo",
+            "actions": "Thao tác"
+        },
+        "payments": "Thanh toán: %done%/%total%",
+        "activeUntil": "Hiệu lực đến %date%",
+        "payNow": "Thanh toán ngay",
+        "cancel": "Hủy",
+        "cancelConfirm": "Hủy gói đăng ký này?",
+        "cannotChange": "Không thể thay đổi gói đăng ký này.",
+        "cancelledUntil": "Đã hủy gói đăng ký. Gói vẫn còn hiệu lực đến %date%.",
+        "cancelled": "Đã hủy gói đăng ký.",
+        "status": {
+            "pending": "Đang chờ",
+            "active": "Đang hoạt động",
+            "suspended": "Tạm ngưng",
+            "pending-cancel": "Chờ hủy",
+            "cancelled": "Đã hủy",
+            "expired": "Đã hết hạn",
+            "ended": "Đã kết thúc"
+        },
+        "period": {
+            "week": "mỗi tuần",
+            "month": "mỗi tháng",
+            "year": "mỗi năm"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Liên kết thanh toán này không hợp lệ.",
+        "createFailed": "Không thể tạo khoản thanh toán crypto. Vui lòng thử lại sau vài phút.",
+        "productNote": "Giá thông thường được thanh toán khi đăng ký và sau đó mỗi kỳ một lần, bằng liên kết thanh toán crypto gửi qua email.",
+        "productLength": "Số lần thanh toán: %count%",
+        "checkoutNote": "Thanh toán bằng crypto (USDT, USDC, ETH, BTC hoặc SOL). Các lần gia hạn được thanh toán qua liên kết gửi bằng email: không có khoản nào bị trừ tự động.",
+        "renewal": "Gia hạn",
+        "return": {
+            "paid": "Đã nhận thanh toán. Cảm ơn bạn!",
+            "pending": "Khoản thanh toán của bạn đang được xác nhận trên blockchain. Việc này có thể mất vài phút.",
+            "cancelled": "Thanh toán chưa hoàn tất. Bạn có thể thanh toán bất cứ lúc nào bằng liên kết trong email."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Gia hạn gói đăng ký của bạn: %product%",
+                "title": "Gói đăng ký của bạn sắp được gia hạn",
+                "body": "Gói đăng ký %product% của bạn sẽ gia hạn vào %date%. Số tiền: %amount%. Thanh toán bằng nút bên dưới với USDT, USDC hoặc đồng coin khác, từ ví của bạn hoặc từ sàn giao dịch. Không có khoản nào bị trừ tự động."
+            },
+            "reminder": {
+                "subject": "Nhắc nhở: gia hạn %product% cần thanh toán",
+                "title": "Đơn gia hạn của bạn đang chờ thanh toán",
+                "body": "Gia hạn %product% đã đến hạn vào %date% và chưa được thanh toán. Số tiền: %amount%. Hãy thanh toán trước %payBy% để giữ gói đăng ký còn hiệu lực."
+            },
+            "suspended": {
+                "subject": "Gói đăng ký của bạn đã bị tạm ngưng: %product%",
+                "title": "Gói đăng ký bị tạm ngưng",
+                "body": "Chúng tôi chưa nhận được khoản thanh toán gia hạn, vì vậy gói đăng ký %product% của bạn đã bị tạm ngưng. Thanh toán ngay để kích hoạt lại tức thì. Nếu không thanh toán, gói sẽ hết hạn vào %date%."
+            },
+            "expired": {
+                "subject": "Gói đăng ký của bạn đã hết hạn: %product%",
+                "title": "Gói đăng ký đã hết hạn",
+                "body": "Gói đăng ký %product% của bạn đã hết hạn vì chưa thanh toán gia hạn. Bạn có thể đăng ký lại từ cửa hàng bất cứ lúc nào."
+            },
+            "account": "Bạn có thể xem và hủy các gói đăng ký trong tài khoản của mình:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Gói đăng ký crypto cần tài khoản khách hàng: vui lòng đăng nhập hoặc tạo tài khoản (không dùng chế độ khách).",
+        "blokbay-subscription-payment": "Gói đăng ký crypto chỉ có thể thanh toán bằng crypto: vui lòng chọn phương thức thanh toán crypto."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Gói đăng ký crypto cần tài khoản khách hàng: vui lòng đăng nhập hoặc tạo tài khoản (không dùng chế độ khách).",
+        "blokbay-subscription-payment": "Gói đăng ký crypto chỉ có thể thanh toán bằng crypto: vui lòng chọn phương thức thanh toán crypto."
+    }
+}

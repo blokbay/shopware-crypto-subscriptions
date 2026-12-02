@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "암호화폐 구독",
+        "intro": "갱신할 때마다 갱신 주문이 생성되고 고객은 이메일로 결제 링크를 받습니다. 미결제 구독은 유예 기간 후 일시 중지되고 이후 만료됩니다.",
+        "empty": "아직 암호화폐 구독이 없습니다.",
+        "col": {
+            "subscription": "구독",
+            "customer": "고객",
+            "status": "상태",
+            "amount": "금액",
+            "next": "다음 결제",
+            "renewal": "갱신 열기",
+            "actions": "작업"
+        },
+        "payments": "결제: {total}회 중 {done}회",
+        "untilCancelled": "취소할 때까지",
+        "sendLink": "지금 결제 링크 보내기",
+        "linkSent": "고객에게 결제 링크를 보냈습니다.",
+        "cancel": "취소",
+        "cancelConfirm": "이 구독을 취소하시겠습니까?",
+        "cancelled": "구독이 취소되었습니다.",
+        "cannotChange": "이 구독은 변경할 수 없습니다.",
+        "status": {
+            "pending": "대기 중",
+            "active": "활성",
+            "suspended": "일시 중지됨",
+            "pending-cancel": "취소 예정",
+            "cancelled": "취소됨",
+            "expired": "만료됨",
+            "ended": "종료됨"
+        },
+        "period": {
+            "week": "매주",
+            "month": "매월",
+            "year": "매년"
+        },
+        "error": "문제가 발생했습니다. 다시 시도하세요.",
+        "refresh": "새로 고침"
+    }
+}

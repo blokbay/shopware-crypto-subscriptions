@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Kripto abonelikler",
+            "empty": "Henüz kripto aboneliğin yok."
+        },
+        "col": {
+            "subscription": "Abonelik",
+            "status": "Durum",
+            "next": "Sonraki ödeme",
+            "actions": "İşlemler"
+        },
+        "payments": "Ödemeler: %done% / %total%",
+        "activeUntil": "%date% tarihine kadar aktif",
+        "payNow": "Şimdi öde",
+        "cancel": "İptal et",
+        "cancelConfirm": "Bu abonelik iptal edilsin mi?",
+        "cannotChange": "Bu abonelik değiştirilemez.",
+        "cancelledUntil": "Abonelik iptal edildi. %date% tarihine kadar aktif kalır.",
+        "cancelled": "Abonelik iptal edildi.",
+        "status": {
+            "pending": "Beklemede",
+            "active": "Aktif",
+            "suspended": "Askıya alındı",
+            "pending-cancel": "İptal bekliyor",
+            "cancelled": "İptal edildi",
+            "expired": "Süresi doldu",
+            "ended": "Sona erdi"
+        },
+        "period": {
+            "week": "her hafta",
+            "month": "her ay",
+            "year": "her yıl"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Bu ödeme bağlantısı geçerli değil.",
+        "createFailed": "Kripto ödeme oluşturulamadı. Lütfen birkaç dakika sonra tekrar dene.",
+        "productNote": "Normal fiyat kayıt sırasında, ardından her dönem bir kez, e-postayla gönderilen bir kripto ödeme bağlantısıyla ödenir.",
+        "productLength": "Ödeme sayısı: %count%",
+        "checkoutNote": "Kripto ile öde (USDT, USDC, ETH, BTC veya SOL). Yenilemeler e-postayla gönderilen bir bağlantıyla ödenir: hiçbir şey otomatik olarak tahsil edilmez.",
+        "renewal": "Yenileme",
+        "return": {
+            "paid": "Ödeme alındı. Teşekkürler!",
+            "pending": "Ödemeniz blokzincirde onaylanıyor. Bu birkaç dakika sürebilir.",
+            "cancelled": "Ödeme tamamlanmadı. E-postadaki bağlantıyla istediğiniz zaman ödeyebilirsiniz."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Aboneliğinin yenilenmesi: %product%",
+                "title": "Aboneliğin yakında yenileniyor",
+                "body": "%product% aboneliğin %date% tarihinde yenileniyor. Tutar: %amount%. Aşağıdaki düğmeyle USDT, USDC veya başka bir coin ile, cüzdanından ya da bir borsadan öde. Hiçbir şey otomatik olarak tahsil edilmez."
+            },
+            "reminder": {
+                "subject": "Hatırlatma: %product% yenilemesi ödenmeyi bekliyor",
+                "title": "Yenilemen ödeme bekliyor",
+                "body": "%product% yenilemesinin son ödeme tarihi %date% idi ve henüz ödenmedi. Tutar: %amount%. Aboneliğini aktif tutmak için %payBy% tarihine kadar öde."
+            },
+            "suspended": {
+                "subject": "Aboneliğin askıya alındı: %product%",
+                "title": "Abonelik askıya alındı",
+                "body": "Yenileme ödemesini almadık, bu yüzden %product% aboneliğin askıya alındı. Hemen yeniden etkinleştirmek için şimdi öde. Ödeme yapılmazsa %date% tarihinde sona erer."
+            },
+            "expired": {
+                "subject": "Aboneliğinin süresi doldu: %product%",
+                "title": "Abonelik sona erdi",
+                "body": "Yenileme ödenmediği için %product% aboneliğinin süresi doldu. Mağazadan istediğin zaman yeniden abone olabilirsin."
+            },
+            "account": "Aboneliklerini hesabından görebilir ve iptal edebilirsin:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Kripto abonelikleri için müşteri hesabı gerekir: lütfen giriş yapın veya hesap oluşturun (misafir olarak değil).",
+        "blokbay-subscription-payment": "Kripto abonelikleri yalnızca kriptoyla ödenebilir: lütfen kripto ödeme yöntemini seçin."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Kripto abonelikleri için müşteri hesabı gerekir: lütfen giriş yapın veya hesap oluşturun (misafir olarak değil).",
+        "blokbay-subscription-payment": "Kripto abonelikleri yalnızca kriptoyla ödenebilir: lütfen kripto ödeme yöntemini seçin."
+    }
+}

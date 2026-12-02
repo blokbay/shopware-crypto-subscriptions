@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Suscripciones en cripto",
+        "intro": "En cada renovación se crea un pedido de renovación y el cliente recibe el enlace de pago por email. Las suscripciones no pagadas se suspenden tras el periodo de gracia y caducan más tarde.",
+        "empty": "Todavía no hay suscripciones en cripto.",
+        "col": {
+            "subscription": "Suscripción",
+            "customer": "Cliente",
+            "status": "Estado",
+            "amount": "Importe",
+            "next": "Próximo pago",
+            "renewal": "Abrir la renovación",
+            "actions": "Acciones"
+        },
+        "payments": "Pagos: {done} de {total}",
+        "untilCancelled": "Hasta que se cancele",
+        "sendLink": "Enviar ahora el enlace de pago",
+        "linkSent": "Enlace de pago enviado al cliente.",
+        "cancel": "Cancelar",
+        "cancelConfirm": "¿Cancelar esta suscripción?",
+        "cancelled": "Suscripción cancelada.",
+        "cannotChange": "Esta suscripción no se puede modificar.",
+        "status": {
+            "pending": "Pendiente",
+            "active": "Activa",
+            "suspended": "Suspendida",
+            "pending-cancel": "Pendiente de cancelación",
+            "cancelled": "Cancelada",
+            "expired": "Caducada",
+            "ended": "Finalizada"
+        },
+        "period": {
+            "week": "cada semana",
+            "month": "cada mes",
+            "year": "cada año"
+        },
+        "error": "Algo ha fallado. Inténtalo de nuevo.",
+        "refresh": "Actualizar"
+    }
+}

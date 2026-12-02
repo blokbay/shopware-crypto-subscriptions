@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Gói đăng ký crypto",
+        "intro": "Mỗi lần gia hạn, một đơn gia hạn được tạo và khách hàng nhận liên kết thanh toán qua email. Gói đăng ký chưa thanh toán sẽ bị tạm ngưng sau thời gian ân hạn và hết hạn sau đó.",
+        "empty": "Chưa có gói đăng ký crypto nào.",
+        "col": {
+            "subscription": "Gói đăng ký",
+            "customer": "Khách hàng",
+            "status": "Trạng thái",
+            "amount": "Số tiền",
+            "next": "Thanh toán tiếp theo",
+            "renewal": "Mở đơn gia hạn",
+            "actions": "Thao tác"
+        },
+        "payments": "Thanh toán: {done}/{total}",
+        "untilCancelled": "Cho đến khi hủy",
+        "sendLink": "Gửi liên kết thanh toán ngay",
+        "linkSent": "Đã gửi liên kết thanh toán cho khách hàng.",
+        "cancel": "Hủy",
+        "cancelConfirm": "Hủy gói đăng ký này?",
+        "cancelled": "Đã hủy gói đăng ký.",
+        "cannotChange": "Không thể thay đổi gói đăng ký này.",
+        "status": {
+            "pending": "Đang chờ",
+            "active": "Đang hoạt động",
+            "suspended": "Tạm ngưng",
+            "pending-cancel": "Chờ hủy",
+            "cancelled": "Đã hủy",
+            "expired": "Đã hết hạn",
+            "ended": "Đã kết thúc"
+        },
+        "period": {
+            "week": "mỗi tuần",
+            "month": "mỗi tháng",
+            "year": "mỗi năm"
+        },
+        "error": "Đã xảy ra lỗi. Vui lòng thử lại.",
+        "refresh": "Làm mới"
+    }
+}

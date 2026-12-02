@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Abonnements en crypto",
+            "empty": "Tu n'as pas encore d'abonnement en crypto."
+        },
+        "col": {
+            "subscription": "Abonnement",
+            "status": "État",
+            "next": "Prochain paiement",
+            "actions": "Actions"
+        },
+        "payments": "Paiements : %done% sur %total%",
+        "activeUntil": "Actif jusqu'au %date%",
+        "payNow": "Payer maintenant",
+        "cancel": "Annuler",
+        "cancelConfirm": "Annuler cet abonnement ?",
+        "cannotChange": "Cet abonnement ne peut pas être modifié.",
+        "cancelledUntil": "Abonnement annulé. Il reste actif jusqu'au %date%.",
+        "cancelled": "Abonnement annulé.",
+        "status": {
+            "pending": "En attente",
+            "active": "Actif",
+            "suspended": "Suspendu",
+            "pending-cancel": "Annulation en cours",
+            "cancelled": "Annulé",
+            "expired": "Expiré",
+            "ended": "Terminé"
+        },
+        "period": {
+            "week": "chaque semaine",
+            "month": "chaque mois",
+            "year": "chaque année"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Ce lien de paiement n'est pas valide.",
+        "createFailed": "Le paiement en crypto n'a pas pu être créé. Réessaie dans quelques minutes.",
+        "productNote": "Le prix normal est payé à l'inscription, puis une fois par période, avec un lien de paiement en crypto envoyé par e-mail.",
+        "productLength": "Nombre de paiements : %count%",
+        "checkoutNote": "Paie en crypto (USDT, USDC, ETH, BTC ou SOL). Les renouvellements se paient avec un lien envoyé par e-mail : rien n'est prélevé automatiquement.",
+        "renewal": "Renouvellement",
+        "return": {
+            "paid": "Paiement reçu. Merci !",
+            "pending": "Votre paiement est en cours de confirmation sur la blockchain. Cela peut prendre quelques minutes.",
+            "cancelled": "Le paiement n'a pas été effectué. Vous pouvez payer à tout moment avec le lien de l'e-mail."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Renouvellement de ton abonnement : %product%",
+                "title": "Ton abonnement se renouvelle bientôt",
+                "body": "Ton abonnement à %product% se renouvelle le %date%. Montant : %amount%. Paie avec le bouton ci-dessous en USDT, USDC ou une autre crypto, depuis ton wallet ou une plateforme d'échange. Rien n'est prélevé automatiquement."
+            },
+            "reminder": {
+                "subject": "Rappel : renouvellement de %product% à payer",
+                "title": "Ton renouvellement attend ton paiement",
+                "body": "Le renouvellement de %product% était dû le %date% et n'a pas encore été payé. Montant : %amount%. Paie avant le %payBy% pour garder ton abonnement actif."
+            },
+            "suspended": {
+                "subject": "Ton abonnement est suspendu : %product%",
+                "title": "Abonnement suspendu",
+                "body": "Nous n'avons pas reçu le paiement du renouvellement, ton abonnement à %product% est donc suspendu. Paie maintenant pour le réactiver tout de suite. Sans paiement, il expire le %date%."
+            },
+            "expired": {
+                "subject": "Ton abonnement a expiré : %product%",
+                "title": "Abonnement expiré",
+                "body": "Ton abonnement à %product% a expiré car le renouvellement n'a pas été payé. Tu peux te réabonner depuis la boutique à tout moment."
+            },
+            "account": "Tu peux voir et annuler tes abonnements dans ton compte :"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Les abonnements crypto nécessitent un compte client : connectez-vous ou créez un compte (pas en tant qu'invité).",
+        "blokbay-subscription-payment": "Les abonnements crypto se paient uniquement en crypto : choisissez le moyen de paiement crypto."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Les abonnements crypto nécessitent un compte client : connectez-vous ou créez un compte (pas en tant qu'invité).",
+        "blokbay-subscription-payment": "Les abonnements crypto se paient uniquement en crypto : choisissez le moyen de paiement crypto."
+    }
+}

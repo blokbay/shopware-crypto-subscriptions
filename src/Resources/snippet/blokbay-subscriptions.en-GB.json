@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Crypto subscriptions",
+            "empty": "You have no crypto subscriptions yet."
+        },
+        "col": {
+            "subscription": "Subscription",
+            "status": "Status",
+            "next": "Next payment",
+            "actions": "Actions"
+        },
+        "payments": "Payments: %done% of %total%",
+        "activeUntil": "Active until %date%",
+        "payNow": "Pay now",
+        "cancel": "Cancel",
+        "cancelConfirm": "Cancel this subscription?",
+        "cannotChange": "This subscription cannot be changed.",
+        "cancelledUntil": "Subscription cancelled. It stays active until %date%.",
+        "cancelled": "Subscription cancelled.",
+        "status": {
+            "pending": "Pending",
+            "active": "Active",
+            "suspended": "Suspended",
+            "pending-cancel": "Pending cancellation",
+            "cancelled": "Cancelled",
+            "expired": "Expired",
+            "ended": "Ended"
+        },
+        "period": {
+            "week": "every week",
+            "month": "every month",
+            "year": "every year"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "This payment link is not valid.",
+        "createFailed": "The crypto payment could not be created. Please try again in a few minutes.",
+        "productNote": "The regular price is paid at sign-up and then once per period, with a crypto payment link sent by email.",
+        "productLength": "Number of payments: %count%",
+        "checkoutNote": "Pay in crypto (USDT, USDC, ETH, BTC or SOL). Renewals are paid with a link sent by email: nothing is charged automatically.",
+        "renewal": "Renewal",
+        "return": {
+            "paid": "Payment received. Thank you!",
+            "pending": "Your payment is being confirmed on the blockchain. This can take a few minutes.",
+            "cancelled": "The payment was not completed. You can pay at any time with the link in the email."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Renewal of your subscription: %product%",
+                "title": "Your subscription renews soon",
+                "body": "Your subscription to %product% renews on %date%. Amount: %amount%. Pay with the button below in USDT, USDC or another coin, from your wallet or an exchange. Nothing is charged automatically."
+            },
+            "reminder": {
+                "subject": "Reminder: renewal of %product% to pay",
+                "title": "Your renewal is waiting for payment",
+                "body": "The renewal of %product% was due on %date% and has not been paid yet. Amount: %amount%. Pay by %payBy% to keep your subscription active."
+            },
+            "suspended": {
+                "subject": "Your subscription is suspended: %product%",
+                "title": "Subscription suspended",
+                "body": "We have not received the renewal payment, so your subscription to %product% is suspended. Pay now to reactivate it at once. Without payment it expires on %date%."
+            },
+            "expired": {
+                "subject": "Your subscription has expired: %product%",
+                "title": "Subscription expired",
+                "body": "Your subscription to %product% has expired because the renewal was not paid. You can subscribe again from the store at any time."
+            },
+            "account": "You can see and cancel your subscriptions in your account:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Crypto subscriptions need a customer account: please sign in or create an account (not as a guest).",
+        "blokbay-subscription-payment": "Crypto subscriptions can only be paid in crypto: please choose the crypto payment method."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Crypto subscriptions need a customer account: please sign in or create an account (not as a guest).",
+        "blokbay-subscription-payment": "Crypto subscriptions can only be paid in crypto: please choose the crypto payment method."
+    }
+}

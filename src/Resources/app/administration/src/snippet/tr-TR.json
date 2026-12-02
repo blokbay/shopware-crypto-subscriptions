@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Kripto abonelikler",
+        "intro": "Her yenilemede bir yenileme siparişi oluşturulur ve müşteri ödeme bağlantısını e-postayla alır. Ödenmeyen abonelikler ek süreden sonra askıya alınır ve daha sonra sona erer.",
+        "empty": "Henüz kripto abonelik yok.",
+        "col": {
+            "subscription": "Abonelik",
+            "customer": "Müşteri",
+            "status": "Durum",
+            "amount": "Tutar",
+            "next": "Sonraki ödeme",
+            "renewal": "Açık yenileme",
+            "actions": "İşlemler"
+        },
+        "payments": "Ödemeler: {done} / {total}",
+        "untilCancelled": "İptal edilene kadar",
+        "sendLink": "Ödeme bağlantısını şimdi gönder",
+        "linkSent": "Ödeme bağlantısı müşteriye gönderildi.",
+        "cancel": "İptal et",
+        "cancelConfirm": "Bu abonelik iptal edilsin mi?",
+        "cancelled": "Abonelik iptal edildi.",
+        "cannotChange": "Bu abonelik değiştirilemez.",
+        "status": {
+            "pending": "Beklemede",
+            "active": "Aktif",
+            "suspended": "Askıya alındı",
+            "pending-cancel": "İptal bekliyor",
+            "cancelled": "İptal edildi",
+            "expired": "Süresi doldu",
+            "ended": "Sona erdi"
+        },
+        "period": {
+            "week": "her hafta",
+            "month": "her ay",
+            "year": "her yıl"
+        },
+        "error": "Bir sorun oluştu. Lütfen tekrar deneyin.",
+        "refresh": "Yenile"
+    }
+}

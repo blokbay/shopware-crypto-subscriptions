@@ -1,0 +1,56 @@
+{% sw_extends '@Storefront/storefront/page/account/_page.html.twig' %}
+
+{% block page_account_main_content %}
+    <div class="account-blokbay-subscriptions">
+        <div class="account-welcome">
+            <h1>{{ 'blokbaySubscriptions.account.title'|trans|sw_sanitize }}</h1>
+            <p>{{ 'blokbaySubscriptions.checkoutNote'|trans|sw_sanitize }}</p>
+        </div>
+        {% if blokbaySubscriptions is empty %}
+            {% sw_include '@Storefront/storefront/utilities/alert.html.twig' with {
+                type: 'info',
+                content: 'blokbaySubscriptions.account.empty'|trans|sw_sanitize
+            } %}
+        {% else %}
+            <div class="table-responsive">
+                <table class="table blokbay-subscriptions-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">{{ 'blokbaySubscriptions.col.subscription'|trans|sw_sanitize }}</th>
+                            <th scope="col">{{ 'blokbaySubscriptions.col.status'|trans|sw_sanitize }}</th>
+                            <th scope="col">{{ 'blokbaySubscriptions.col.next'|trans|sw_sanitize }}</th>
+                            <th scope="col">{{ 'blokbaySubscriptions.col.actions'|trans|sw_sanitize }}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for sub in blokbaySubscriptions %}
+                            <tr data-blokbay-subscription="{{ sub.number }}">
+                                <td>
+                                    <strong>#{{ sub.number }} {{ sub.product_name }}</strong>{% if sub.quantity > 1 %} &times; {{ sub.quantity }}{% endif %}<br>
+                                    {{ 'blokbaySubscriptions.amountPeriod'|trans({'%amount%': sub.amountValue|currency(sub.currency), '%period%': ('blokbaySubscriptions.period.' ~ sub.period)|trans})|sw_sanitize }}
+                                    {% if sub.length > 0 %}<br><small>{{ 'blokbaySubscriptions.payments'|trans({'%done%': sub.payments, '%total%': sub.length})|sw_sanitize }}</small>{% endif %}
+                                </td>
+                                <td>
+                                    {{ ('blokbaySubscriptions.status.' ~ sub.status)|trans|sw_sanitize }}
+                                    {% if sub.status == 'pending-cancel' and sub.nextDate %}<br><small>{{ 'blokbaySubscriptions.activeUntil'|trans({'%date%': sub.nextDate})|sw_sanitize }}</small>{% endif %}
+                                </td>
+                                <td>{% if sub.status in ['active', 'suspended'] %}{{ sub.nextDate }}{% endif %}</td>
+                                <td>
+                                    {% if sub.payUrl %}
+                                        <a class="btn btn-primary btn-sm mb-1" href="{{ sub.payUrl }}">{{ 'blokbaySubscriptions.payNow'|trans|sw_sanitize }}</a>
+                                    {% endif %}
+                                    {% if sub.cancellable %}
+                                        <form method="post" action="{{ path('frontend.account.blokbay.subscriptions.cancel', {id: sub.id}) }}" class="d-inline"
+                                              onsubmit="return confirm({{ 'blokbaySubscriptions.cancelConfirm'|trans|json_encode }});">
+                                            <button type="submit" class="btn btn-outline-secondary btn-sm mb-1">{{ 'blokbaySubscriptions.cancel'|trans|sw_sanitize }}</button>
+                                        </form>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

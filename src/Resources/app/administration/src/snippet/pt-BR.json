@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Assinaturas em cripto",
+        "intro": "A cada renovação é criado um pedido de renovação e o cliente recebe o link de pagamento por e-mail. Assinaturas não pagas são suspensas após o período de carência e expiram depois.",
+        "empty": "Ainda não há assinaturas em cripto.",
+        "col": {
+            "subscription": "Assinatura",
+            "customer": "Cliente",
+            "status": "Status",
+            "amount": "Valor",
+            "next": "Próximo pagamento",
+            "renewal": "Abrir renovação",
+            "actions": "Ações"
+        },
+        "payments": "Pagamentos: {done} de {total}",
+        "untilCancelled": "Até ser cancelada",
+        "sendLink": "Enviar link de pagamento agora",
+        "linkSent": "Link de pagamento enviado ao cliente.",
+        "cancel": "Cancelar",
+        "cancelConfirm": "Cancelar esta assinatura?",
+        "cancelled": "Assinatura cancelada.",
+        "cannotChange": "Esta assinatura não pode ser alterada.",
+        "status": {
+            "pending": "Pendente",
+            "active": "Ativa",
+            "suspended": "Suspensa",
+            "pending-cancel": "Cancelamento pendente",
+            "cancelled": "Cancelada",
+            "expired": "Expirada",
+            "ended": "Encerrada"
+        },
+        "period": {
+            "week": "toda semana",
+            "month": "todo mês",
+            "year": "todo ano"
+        },
+        "error": "Algo deu errado. Tente novamente.",
+        "refresh": "Atualizar"
+    }
+}

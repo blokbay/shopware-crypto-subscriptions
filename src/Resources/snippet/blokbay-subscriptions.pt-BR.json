@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Assinaturas em cripto",
+            "empty": "Você ainda não tem assinaturas em cripto."
+        },
+        "col": {
+            "subscription": "Assinatura",
+            "status": "Status",
+            "next": "Próximo pagamento",
+            "actions": "Ações"
+        },
+        "payments": "Pagamentos: %done% de %total%",
+        "activeUntil": "Ativa até %date%",
+        "payNow": "Pagar agora",
+        "cancel": "Cancelar",
+        "cancelConfirm": "Cancelar esta assinatura?",
+        "cannotChange": "Esta assinatura não pode ser alterada.",
+        "cancelledUntil": "Assinatura cancelada. Ela continua ativa até %date%.",
+        "cancelled": "Assinatura cancelada.",
+        "status": {
+            "pending": "Pendente",
+            "active": "Ativa",
+            "suspended": "Suspensa",
+            "pending-cancel": "Cancelamento pendente",
+            "cancelled": "Cancelada",
+            "expired": "Expirada",
+            "ended": "Encerrada"
+        },
+        "period": {
+            "week": "toda semana",
+            "month": "todo mês",
+            "year": "todo ano"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Este link de pagamento não é válido.",
+        "createFailed": "Não foi possível criar o pagamento em cripto. Tente novamente em alguns minutos.",
+        "productNote": "O preço normal é pago na assinatura e depois uma vez por período, com um link de pagamento em cripto enviado por e-mail.",
+        "productLength": "Número de pagamentos: %count%",
+        "checkoutNote": "Pague em cripto (USDT, USDC, ETH, BTC ou SOL). As renovações são pagas com um link enviado por e-mail: nada é cobrado automaticamente.",
+        "renewal": "Renovação",
+        "return": {
+            "paid": "Pagamento recebido. Obrigado!",
+            "pending": "Seu pagamento está sendo confirmado na blockchain. Isso pode levar alguns minutos.",
+            "cancelled": "O pagamento não foi concluído. Você pode pagar a qualquer momento pelo link do e-mail."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Renovação da sua assinatura: %product%",
+                "title": "Sua assinatura será renovada em breve",
+                "body": "Sua assinatura de %product% será renovada em %date%. Valor: %amount%. Pague pelo botão abaixo em USDT, USDC ou outra moeda, pela sua carteira ou por uma corretora. Nada é cobrado automaticamente."
+            },
+            "reminder": {
+                "subject": "Lembrete: renovação de %product% a pagar",
+                "title": "Sua renovação está aguardando pagamento",
+                "body": "A renovação de %product% venceu em %date% e ainda não foi paga. Valor: %amount%. Pague até %payBy% para manter sua assinatura ativa."
+            },
+            "suspended": {
+                "subject": "Sua assinatura está suspensa: %product%",
+                "title": "Assinatura suspensa",
+                "body": "Não recebemos o pagamento da renovação, por isso sua assinatura de %product% está suspensa. Pague agora para reativá-la na hora. Sem pagamento, ela expira em %date%."
+            },
+            "expired": {
+                "subject": "Sua assinatura expirou: %product%",
+                "title": "Assinatura expirada",
+                "body": "Sua assinatura de %product% expirou porque a renovação não foi paga. Você pode assinar novamente pela loja a qualquer momento."
+            },
+            "account": "Você pode ver e cancelar suas assinaturas na sua conta:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Assinaturas cripto precisam de uma conta de cliente: entre ou crie uma conta (não como convidado).",
+        "blokbay-subscription-payment": "Assinaturas cripto só podem ser pagas em cripto: escolha o método de pagamento cripto."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Assinaturas cripto precisam de uma conta de cliente: entre ou crie uma conta (não como convidado).",
+        "blokbay-subscription-payment": "Assinaturas cripto só podem ser pagas em cripto: escolha o método de pagamento cripto."
+    }
+}

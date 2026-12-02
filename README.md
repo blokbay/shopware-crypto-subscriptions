@@ -1,0 +1,44 @@
+# Blokbay Crypto Subscriptions for Shopware 6
+
+**All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
+
+Sell weekly, monthly or yearly plans paid in crypto (USDT, USDC, ETH, BTC, SOL). Every payment goes from the customer straight to your
+own wallet: Blokbay never holds the funds, 1% of each payment is withheld automatically, no fixed costs, no documents to send.
+
+Crypto wallets cannot be charged automatically and this extension never tries to. Every renewal is a payment link:
+
+1. A few days before the due date a renewal order is created (same product, quantity and price as at sign-up, no shipping cost) and the
+   customer receives an email with a "Pay now" button.
+2. "Pay now" always opens a valid Blokbay payment page: the open payment while it is valid, otherwise a new one.
+3. When the payment is confirmed (signed webhook of the Blokbay crypto payment method) the renewal order is paid and the subscription
+   runs for one more period, counted from the old due date.
+4. Unpaid renewals: reminders on the days you choose, suspension after the grace period, expiry later (the renewal order is cancelled).
+   A suspended customer can pay at any time and is reactivated at once.
+
+Requires the extension **Blokbay crypto payments** (BlokbayPayment 1.2 or later) with its keys and its webhook URL: nothing else to set up
+in Blokbay. Shopware 6.7.
+
+## Setup
+1. Install and set up Blokbay crypto payments (keys, webhook URL `https://YOUR-SHOP/api/_action/blokbay/webhook`).
+2. Install and activate this extension. Settings: days before the due date for the payment link (3), reminders ("0, 3"), grace period (7),
+   expiry (14).
+3. Open a product, tab Specifications > Custom fields > "Crypto subscription": choose the billing period and, if you want, the number of
+   payments (empty = until cancelled).
+4. Make sure the scheduled tasks of Shopware run (the renewal check runs every hour). `bin/console blokbay:subscriptions:run` runs it at once.
+
+A cart with a subscription needs a customer account (not a guest) and the crypto payment method. Customers see and cancel their
+subscriptions in their account ("Crypto subscriptions"); a cancelled subscription stays active until the end of the paid period. The list
+of all subscriptions, with "Send payment link now" and "Cancel", is in Orders > Crypto subscriptions. Emails use the language of the
+customer (16 languages).
+
+You remain the seller: you are responsible for your shop, your products and your obligations towards your customers.
+
+---
+
+# Blokbay Krypto-Abonnements für Shopware 6 (Deutsch)
+
+Wöchentliche, monatliche oder jährliche Abos, bezahlt mit Krypto (USDT, USDC, ETH, BTC, SOL), direkt in Ihr eigenes Wallet: Blokbay
+verwahrt nie Gelder, 1 % pro Zahlung, keine Fixkosten, keine Dokumente. Nichts wird automatisch abgebucht: Für jede Verlängerung wird eine
+Bestellung angelegt und der Kunde erhält per E-Mail einen Link „Jetzt bezahlen“, der immer eine gültige Blokbay-Zahlungsseite öffnet.
+Erinnerungen, Kulanzzeit, Sperre und Ablauf sind einstellbar. Benötigt die Erweiterung „Blokbay Krypto-Zahlungen“ (gleiche Schlüssel und
+Webhook-URL). Einstellungen am Produkt unter Zusatzfelder > „Crypto subscription“, Übersicht unter Bestellungen > Crypto subscriptions.

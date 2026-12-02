@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Suscripciones en cripto",
+            "empty": "Todavía no tienes suscripciones en cripto."
+        },
+        "col": {
+            "subscription": "Suscripción",
+            "status": "Estado",
+            "next": "Próximo pago",
+            "actions": "Acciones"
+        },
+        "payments": "Pagos: %done% de %total%",
+        "activeUntil": "Activa hasta el %date%",
+        "payNow": "Pagar ahora",
+        "cancel": "Cancelar",
+        "cancelConfirm": "¿Cancelar esta suscripción?",
+        "cannotChange": "Esta suscripción no se puede modificar.",
+        "cancelledUntil": "Suscripción cancelada. Seguirá activa hasta el %date%.",
+        "cancelled": "Suscripción cancelada.",
+        "status": {
+            "pending": "Pendiente",
+            "active": "Activa",
+            "suspended": "Suspendida",
+            "pending-cancel": "Pendiente de cancelación",
+            "cancelled": "Cancelada",
+            "expired": "Caducada",
+            "ended": "Finalizada"
+        },
+        "period": {
+            "week": "cada semana",
+            "month": "cada mes",
+            "year": "cada año"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Este enlace de pago no es válido.",
+        "createFailed": "No se ha podido crear el pago en cripto. Vuelve a intentarlo en unos minutos.",
+        "productNote": "El precio normal se paga al suscribirse y luego una vez por periodo, con un enlace de pago en cripto enviado por email.",
+        "productLength": "Número de pagos: %count%",
+        "checkoutNote": "Paga en cripto (USDT, USDC, ETH, BTC o SOL). Las renovaciones se pagan con un enlace enviado por email: no se cobra nada automáticamente.",
+        "renewal": "Renovación",
+        "return": {
+            "paid": "Pago recibido. ¡Gracias!",
+            "pending": "Tu pago se está confirmando en la blockchain. Puede tardar unos minutos.",
+            "cancelled": "El pago no se ha completado. Puedes pagar cuando quieras con el enlace del correo."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Renovación de tu suscripción: %product%",
+                "title": "Tu suscripción se renueva pronto",
+                "body": "Tu suscripción a %product% se renueva el %date%. Importe: %amount%. Paga con el botón de abajo en USDT, USDC u otra moneda, desde tu wallet o un exchange. No se cobra nada automáticamente."
+            },
+            "reminder": {
+                "subject": "Recordatorio: renovación de %product% pendiente de pago",
+                "title": "Tu renovación está pendiente de pago",
+                "body": "La renovación de %product% vencía el %date% y todavía no se ha pagado. Importe: %amount%. Paga antes del %payBy% para mantener activa tu suscripción."
+            },
+            "suspended": {
+                "subject": "Tu suscripción está suspendida: %product%",
+                "title": "Suscripción suspendida",
+                "body": "No hemos recibido el pago de la renovación, así que tu suscripción a %product% está suspendida. Paga ahora para reactivarla al momento. Sin el pago, caduca el %date%."
+            },
+            "expired": {
+                "subject": "Tu suscripción ha caducado: %product%",
+                "title": "Suscripción caducada",
+                "body": "Tu suscripción a %product% ha caducado porque la renovación no se pagó. Puedes volver a suscribirte desde la tienda en cualquier momento."
+            },
+            "account": "Puedes ver y cancelar tus suscripciones en tu cuenta:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Las suscripciones cripto necesitan una cuenta de cliente: inicia sesión o crea una cuenta (no como invitado).",
+        "blokbay-subscription-payment": "Las suscripciones cripto solo se pagan con cripto: elige el método de pago cripto."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Las suscripciones cripto necesitan una cuenta de cliente: inicia sesión o crea una cuenta (no como invitado).",
+        "blokbay-subscription-payment": "Las suscripciones cripto solo se pagan con cripto: elige el método de pago cripto."
+    }
+}

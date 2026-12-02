@@ -1,0 +1,14 @@
+{% sw_extends '@Storefront/storefront/component/buy-widget/buy-widget.html.twig' %}
+
+{% block buy_widget_price %}
+    {{ parent() }}
+    {% set blokbayPeriod = product.translated.customFields.blokbay_sub_period ?? null %}
+    {% if blokbayPeriod in ['week', 'month', 'year'] %}
+        <div class="blokbay-subscription-note alert alert-info py-2 px-3 mt-2 mb-2" data-blokbay-period="{{ blokbayPeriod }}">
+            <strong>{{ ('blokbaySubscriptions.period.' ~ blokbayPeriod)|trans|sw_sanitize }}</strong>.
+            {{ 'blokbaySubscriptions.productNote'|trans|sw_sanitize }}
+            {% set blokbayLength = product.translated.customFields.blokbay_sub_length ?? 0 %}
+            {% if blokbayLength > 0 %}<br>{{ 'blokbaySubscriptions.productLength'|trans({'%count%': blokbayLength})|sw_sanitize }}{% endif %}
+        </div>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Krypto-Abonnements",
+            "empty": "Du hast noch keine Krypto-Abonnements."
+        },
+        "col": {
+            "subscription": "Abonnement",
+            "status": "Status",
+            "next": "Nächste Zahlung",
+            "actions": "Aktionen"
+        },
+        "payments": "Zahlungen: %done% von %total%",
+        "activeUntil": "Aktiv bis %date%",
+        "payNow": "Jetzt bezahlen",
+        "cancel": "Kündigen",
+        "cancelConfirm": "Dieses Abonnement kündigen?",
+        "cannotChange": "Dieses Abonnement kann nicht geändert werden.",
+        "cancelledUntil": "Abonnement gekündigt. Es bleibt bis %date% aktiv.",
+        "cancelled": "Abonnement gekündigt.",
+        "status": {
+            "pending": "Ausstehend",
+            "active": "Aktiv",
+            "suspended": "Pausiert",
+            "pending-cancel": "Kündigung ausstehend",
+            "cancelled": "Gekündigt",
+            "expired": "Abgelaufen",
+            "ended": "Beendet"
+        },
+        "period": {
+            "week": "jede Woche",
+            "month": "jeden Monat",
+            "year": "jedes Jahr"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Dieser Zahlungslink ist ungültig.",
+        "createFailed": "Die Krypto-Zahlung konnte nicht erstellt werden. Bitte versuche es in ein paar Minuten erneut.",
+        "productNote": "Der reguläre Preis wird beim Abschluss und danach einmal pro Zeitraum bezahlt, über einen Krypto-Zahlungslink per E-Mail.",
+        "productLength": "Anzahl der Zahlungen: %count%",
+        "checkoutNote": "Bezahle mit Krypto (USDT, USDC, ETH, BTC oder SOL). Verlängerungen bezahlst du über einen Link per E-Mail: Es wird nichts automatisch abgebucht.",
+        "renewal": "Verlängerung",
+        "return": {
+            "paid": "Zahlung erhalten. Vielen Dank!",
+            "pending": "Ihre Zahlung wird auf der Blockchain bestätigt. Das kann einige Minuten dauern.",
+            "cancelled": "Die Zahlung wurde nicht abgeschlossen. Sie können jederzeit über den Link in der E-Mail bezahlen."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Verlängerung deines Abonnements: %product%",
+                "title": "Dein Abonnement wird bald verlängert",
+                "body": "Dein Abonnement für %product% wird am %date% verlängert. Betrag: %amount%. Bezahle über den Button unten mit USDT, USDC oder einer anderen Coin, aus deinem Wallet oder von einer Börse. Es wird nichts automatisch abgebucht."
+            },
+            "reminder": {
+                "subject": "Erinnerung: Verlängerung von %product% noch offen",
+                "title": "Deine Verlängerung wartet auf Zahlung",
+                "body": "Die Verlängerung von %product% war am %date% fällig und wurde noch nicht bezahlt. Betrag: %amount%. Bezahle bis %payBy%, damit dein Abonnement aktiv bleibt."
+            },
+            "suspended": {
+                "subject": "Dein Abonnement ist pausiert: %product%",
+                "title": "Abonnement pausiert",
+                "body": "Wir haben die Zahlung für die Verlängerung nicht erhalten, daher ist dein Abonnement für %product% pausiert. Bezahle jetzt, um es sofort wieder zu aktivieren. Ohne Zahlung läuft es am %date% ab."
+            },
+            "expired": {
+                "subject": "Dein Abonnement ist abgelaufen: %product%",
+                "title": "Abonnement abgelaufen",
+                "body": "Dein Abonnement für %product% ist abgelaufen, weil die Verlängerung nicht bezahlt wurde. Du kannst es jederzeit im Shop neu abschließen."
+            },
+            "account": "Du kannst deine Abonnements in deinem Konto ansehen und kündigen:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Krypto-Abonnements benötigen ein Kundenkonto: Bitte melden Sie sich an oder legen Sie ein Konto an (nicht als Gast).",
+        "blokbay-subscription-payment": "Krypto-Abonnements können nur mit Krypto bezahlt werden: Bitte wählen Sie die Krypto-Zahlungsart."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Krypto-Abonnements benötigen ein Kundenkonto: Bitte melden Sie sich an oder legen Sie ein Konto an (nicht als Gast).",
+        "blokbay-subscription-payment": "Krypto-Abonnements können nur mit Krypto bezahlt werden: Bitte wählen Sie die Krypto-Zahlungsart."
+    }
+}

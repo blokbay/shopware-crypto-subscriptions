@@ -1,0 +1,14 @@
+{% sw_extends '@Storefront/storefront/base.html.twig' %}
+
+{% block base_content %}
+    <div class="container blokbay-subscription-status py-5">
+        <h1 class="h3">{{ 'blokbaySubscriptions.renewal'|trans|sw_sanitize }}</h1>
+        <p class="lead" data-blokbay-message="{{ blokbayMessage }}">{{ blokbayMessage|trans|sw_sanitize }}</p>
+        {% if blokbayPayUrl %}
+            <p><a class="btn btn-primary" href="{{ blokbayPayUrl }}">{{ 'blokbaySubscriptions.payNow'|trans|sw_sanitize }}</a></p>
+        {% endif %}
+        {% if blokbayAccount %}
+            <p><a href="{{ path('frontend.account.blokbay.subscriptions') }}">{{ 'blokbaySubscriptions.account.title'|trans|sw_sanitize }}</a></p>
+        {% endif %}
+    </div>
+{% endblock %}

@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "加密货币订阅",
+        "intro": "每次续订都会创建一个续订订单，客户会通过电子邮件收到付款链接。未付款的订阅在宽限期后暂停，之后过期。",
+        "empty": "暂无加密货币订阅。",
+        "col": {
+            "subscription": "订阅",
+            "customer": "客户",
+            "status": "状态",
+            "amount": "金额",
+            "next": "下次付款",
+            "renewal": "打开续订",
+            "actions": "操作"
+        },
+        "payments": "付款：第 {done} 次，共 {total} 次",
+        "untilCancelled": "直到取消",
+        "sendLink": "立即发送付款链接",
+        "linkSent": "付款链接已发送给客户。",
+        "cancel": "取消",
+        "cancelConfirm": "要取消此订阅吗？",
+        "cancelled": "订阅已取消。",
+        "cannotChange": "此订阅无法更改。",
+        "status": {
+            "pending": "待处理",
+            "active": "有效",
+            "suspended": "已暂停",
+            "pending-cancel": "待取消",
+            "cancelled": "已取消",
+            "expired": "已过期",
+            "ended": "已结束"
+        },
+        "period": {
+            "week": "每周",
+            "month": "每月",
+            "year": "每年"
+        },
+        "error": "出现问题，请重试。",
+        "refresh": "刷新"
+    }
+}

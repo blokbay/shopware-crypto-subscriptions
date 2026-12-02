@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+    <card>
+        <title>Renewals</title>
+            <title lang="it-IT">Rinnovi</title>
+            <title lang="fr-FR">Renouvellements</title>
+            <title lang="de-DE">Verlängerungen</title>
+            <title lang="es-ES">Renovaciones</title>
+            <title lang="pt-BR">Renovações</title>
+            <title lang="ru-RU">Продления</title>
+            <title lang="zh-CN">续订</title>
+            <title lang="ja-JP">更新</title>
+            <title lang="hi-IN">रिन्यूअल</title>
+            <title lang="ko-KR">갱신</title>
+            <title lang="tr-TR">Yenilemeler</title>
+            <title lang="id-ID">Perpanjangan</title>
+            <title lang="ar-SA">التجديدات</title>
+            <title lang="vi-VN">Gia hạn</title>
+            <title lang="pl-PL">Odnowienia</title>
+
+        <input-field type="int">
+            <name>invoiceDays</name>
+            <label>Send the payment link</label>
+            <label lang="it-IT">Invia il link di pagamento</label>
+            <label lang="fr-FR">Envoyer le lien de paiement</label>
+            <label lang="de-DE">Zahlungslink senden</label>
+            <label lang="es-ES">Enviar el enlace de pago</label>
+            <label lang="pt-BR">Enviar o link de pagamento</label>
+            <label lang="ru-RU">Отправлять ссылку на оплату</label>
+            <label lang="zh-CN">发送付款链接</label>
+            <label lang="ja-JP">支払いリンクの送信</label>
+            <label lang="hi-IN">पेमेंट लिंक भेजें</label>
+            <label lang="ko-KR">결제 링크 보내기</label>
+            <label lang="tr-TR">Ödeme bağlantısını gönder</label>
+            <label lang="id-ID">Kirim tautan pembayaran</label>
+            <label lang="ar-SA">إرسال رابط الدفع</label>
+            <label lang="vi-VN">Gửi liên kết thanh toán</label>
+            <label lang="pl-PL">Wyślij link do płatności</label>
+            <defaultValue>3</defaultValue>
+            <min>0</min>
+            <max>365</max>
+            <helpText>At every renewal a renewal order is created and the customer receives the payment link by email. Unpaid subscriptions are suspended after the grace period and expire later. Days before the due date. Uses the keys and the webhook URL of the Blokbay crypto payment method: nothing else to set up in Blokbay.</helpText>
+            <helpText lang="it-IT">A ogni rinnovo viene creato un ordine di rinnovo e il cliente riceve il link di pagamento per email. Gli abbonamenti non pagati vengono sospesi dopo il periodo di tolleranza e scadono in seguito. Giorni prima della scadenza. Usa le chiavi e l'URL del webhook del metodo di pagamento crypto Blokbay: nient'altro da impostare in Blokbay.</helpText>
+            <helpText lang="fr-FR">À chaque renouvellement, une commande de renouvellement est créée et le client reçoit le lien de paiement par e-mail. Les abonnements impayés sont suspendus après le délai de grâce, puis expirent. Jours avant l'échéance. Utilise les clés et l'URL du webhook du moyen de paiement crypto Blokbay : rien d'autre à configurer dans Blokbay.</helpText>
+            <helpText lang="de-DE">Bei jeder Verlängerung wird eine Verlängerungsbestellung erstellt und der Kunde erhält den Zahlungslink per E-Mail. Unbezahlte Abonnements werden nach der Kulanzfrist pausiert und laufen später ab. Tage vor dem Fälligkeitsdatum. Verwendet die Schlüssel und die Webhook-URL der Blokbay-Krypto-Zahlungsart: In Blokbay ist sonst nichts einzurichten.</helpText>
+            <helpText lang="es-ES">En cada renovación se crea un pedido de renovación y el cliente recibe el enlace de pago por email. Las suscripciones no pagadas se suspenden tras el periodo de gracia y caducan más tarde. Días antes del vencimiento. Usa las claves y la URL del webhook del método de pago cripto de Blokbay: no hay nada más que configurar en Blokbay.</helpText>
+            <helpText lang="pt-BR">A cada renovação é criado um pedido de renovação e o cliente recebe o link de pagamento por e-mail. Assinaturas não pagas são suspensas após o período de carência e expiram depois. Dias antes do vencimento. Usa as chaves e a URL do webhook do método de pagamento cripto Blokbay: nada mais a configurar no Blokbay.</helpText>
+            <helpText lang="ru-RU">При каждом продлении создаётся заказ на продление, и клиент получает ссылку на оплату по email. Неоплаченные подписки приостанавливаются после льготного периода, а затем истекают. За сколько дней до даты платежа. Использует ключи и URL вебхука способа оплаты криптовалютой Blokbay: больше ничего настраивать в Blokbay не нужно.</helpText>
+            <helpText lang="zh-CN">每次续订都会创建一个续订订单，客户会通过电子邮件收到付款链接。未付款的订阅在宽限期后暂停，之后过期。 到期日前的天数。 使用 Blokbay 加密货币支付方式的密钥和 Webhook 网址：无需在 Blokbay 中进行其他设置。</helpText>
+            <helpText lang="ja-JP">更新のたびに更新注文が作成され、顧客はメールで支払いリンクを受け取ります。未払いのサブスクリプションは猶予期間の後に停止され、その後期限切れになります。 支払期日の何日前か。 Blokbay 暗号資産決済のキーと Webhook URL を使用します。Blokbay で他に設定することはありません。</helpText>
+            <helpText lang="hi-IN">हर रिन्यूअल पर एक रिन्यूअल ऑर्डर बनता है और ग्राहक को ईमेल से पेमेंट लिंक मिलता है। बिना पेमेंट वाले सब्सक्रिप्शन ग्रेस पीरियड के बाद निलंबित हो जाते हैं और बाद में समाप्त हो जाते हैं। नियत तारीख से पहले के दिन। Blokbay क्रिप्टो भुगतान विधि की कुंजियाँ और वेबहुक URL इस्तेमाल करता है: Blokbay में और कुछ सेट नहीं करना है।</helpText>
+            <helpText lang="ko-KR">갱신할 때마다 갱신 주문이 생성되고 고객은 이메일로 결제 링크를 받습니다. 미결제 구독은 유예 기간 후 일시 중지되고 이후 만료됩니다. 결제 기한 전 일수. Blokbay 암호화폐 결제 수단의 키와 웹훅 URL을 사용합니다. Blokbay에서 따로 설정할 것은 없습니다.</helpText>
+            <helpText lang="tr-TR">Her yenilemede bir yenileme siparişi oluşturulur ve müşteri ödeme bağlantısını e-postayla alır. Ödenmeyen abonelikler ek süreden sonra askıya alınır ve daha sonra sona erer. Vade tarihinden önceki gün sayısı. Blokbay kripto ödeme yönteminin anahtarlarını ve webhook URL'sini kullanır: Blokbay'de başka bir ayar gerekmez.</helpText>
+            <helpText lang="id-ID">Di setiap perpanjangan, pesanan perpanjangan dibuat dan pelanggan menerima tautan pembayaran lewat email. Langganan yang belum dibayar ditangguhkan setelah masa tenggang dan kemudian kedaluwarsa. Hari sebelum tanggal jatuh tempo. Menggunakan kunci dan URL webhook metode pembayaran kripto Blokbay: tidak ada lagi yang perlu diatur di Blokbay.</helpText>
+            <helpText lang="ar-SA">عند كل تجديد يتم إنشاء طلب تجديد ويتلقى العميل رابط الدفع بالبريد الإلكتروني. يتم تعليق الاشتراكات غير المدفوعة بعد فترة السماح وتنتهي صلاحيتها لاحقًا. عدد الأيام قبل تاريخ الاستحقاق. يستخدم مفاتيح طريقة الدفع بالعملات الرقمية من Blokbay ورابط الويب هوك الخاص بها: لا حاجة لأي إعداد آخر في Blokbay.</helpText>
+            <helpText lang="vi-VN">Mỗi lần gia hạn, một đơn gia hạn được tạo và khách hàng nhận liên kết thanh toán qua email. Gói đăng ký chưa thanh toán sẽ bị tạm ngưng sau thời gian ân hạn và hết hạn sau đó. Số ngày trước ngày đến hạn. Dùng khóa và URL webhook của phương thức thanh toán crypto Blokbay: không cần thiết lập gì thêm trong Blokbay.</helpText>
+            <helpText lang="pl-PL">Przy każdym odnowieniu tworzone jest zamówienie odnowienia, a klient otrzymuje e-mailem link do płatności. Nieopłacone subskrypcje są zawieszane po okresie karencji, a później wygasają. Dni przed terminem płatności. Używa kluczy i adresu URL webhooka metody płatności krypto Blokbay: w Blokbay nie trzeba nic więcej ustawiać.</helpText>
+        </input-field>
+
+        <input-field type="text">
+            <name>reminderDays</name>
+            <label>Reminders</label>
+            <label lang="it-IT">Promemoria</label>
+            <label lang="fr-FR">Rappels</label>
+            <label lang="de-DE">Erinnerungen</label>
+            <label lang="es-ES">Recordatorios</label>
+            <label lang="pt-BR">Lembretes</label>
+            <label lang="ru-RU">Напоминания</label>
+            <label lang="zh-CN">提醒</label>
+            <label lang="ja-JP">リマインダー</label>
+            <label lang="hi-IN">रिमाइंडर</label>
+            <label lang="ko-KR">알림</label>
+            <label lang="tr-TR">Hatırlatmalar</label>
+            <label lang="id-ID">Pengingat</label>
+            <label lang="ar-SA">التذكيرات</label>
+            <label lang="vi-VN">Nhắc nhở</label>
+            <label lang="pl-PL">Przypomnienia</label>
+            <defaultValue>0, 3</defaultValue>
+            <helpText>Days after the due date, separated by commas (0 = on the due date). Leave empty for no reminders.</helpText>
+            <helpText lang="it-IT">Giorni dopo la scadenza, separati da virgole (0 = il giorno della scadenza). Lascia vuoto per non inviare promemoria.</helpText>
+            <helpText lang="fr-FR">Jours après l'échéance, séparés par des virgules (0 = le jour de l'échéance). Laisse vide pour ne pas envoyer de rappels.</helpText>
+            <helpText lang="de-DE">Tage nach dem Fälligkeitsdatum, durch Kommas getrennt (0 = am Fälligkeitstag). Leer lassen für keine Erinnerungen.</helpText>
+            <helpText lang="es-ES">Días después del vencimiento, separados por comas (0 = el día del vencimiento). Déjalo vacío para no enviar recordatorios.</helpText>
+            <helpText lang="pt-BR">Dias após o vencimento, separados por vírgulas (0 = no dia do vencimento). Deixe em branco para não enviar lembretes.</helpText>
+            <helpText lang="ru-RU">Дни после даты платежа через запятую (0 = в день платежа). Оставь пустым, чтобы не отправлять напоминания.</helpText>
+            <helpText lang="zh-CN">到期日后的天数，用逗号分隔（0 = 到期当天）。留空则不发送提醒。</helpText>
+            <helpText lang="ja-JP">支払期日の何日後か、カンマ区切りで入力します (0 = 期日当日)。リマインダーが不要な場合は空欄にしてください。</helpText>
+            <helpText lang="hi-IN">नियत तारीख के बाद के दिन, कॉमा से अलग करें (0 = नियत तारीख को)। कोई रिमाइंडर न भेजने के लिए खाली छोड़ दें।</helpText>
+            <helpText lang="ko-KR">결제 기한 후 일수, 쉼표로 구분 (0 = 기한 당일). 알림이 필요 없으면 비워 두세요.</helpText>
+            <helpText lang="tr-TR">Vade tarihinden sonraki günler, virgülle ayrılmış (0 = vade gününde). Hatırlatma istemiyorsan boş bırak.</helpText>
+            <helpText lang="id-ID">Hari setelah tanggal jatuh tempo, dipisahkan dengan koma (0 = pada tanggal jatuh tempo). Kosongkan jika tidak ingin pengingat.</helpText>
+            <helpText lang="ar-SA">الأيام بعد تاريخ الاستحقاق، مفصولة بفواصل (0 = في تاريخ الاستحقاق). اتركه فارغًا لعدم إرسال تذكيرات.</helpText>
+            <helpText lang="vi-VN">Số ngày sau ngày đến hạn, cách nhau bằng dấu phẩy (0 = đúng ngày đến hạn). Để trống nếu không muốn nhắc nhở.</helpText>
+            <helpText lang="pl-PL">Dni po terminie płatności, oddzielone przecinkami (0 = w dniu terminu). Zostaw puste, aby nie wysyłać przypomnień.</helpText>
+        </input-field>
+
+        <input-field type="int">
+            <name>graceDays</name>
+            <label>Grace period</label>
+            <label lang="it-IT">Periodo di tolleranza</label>
+            <label lang="fr-FR">Délai de grâce</label>
+            <label lang="de-DE">Kulanzfrist</label>
+            <label lang="es-ES">Periodo de gracia</label>
+            <label lang="pt-BR">Período de carência</label>
+            <label lang="ru-RU">Льготный период</label>
+            <label lang="zh-CN">宽限期</label>
+            <label lang="ja-JP">猶予期間</label>
+            <label lang="hi-IN">ग्रेस पीरियड</label>
+            <label lang="ko-KR">유예 기간</label>
+            <label lang="tr-TR">Ek süre</label>
+            <label lang="id-ID">Masa tenggang</label>
+            <label lang="ar-SA">فترة السماح</label>
+            <label lang="vi-VN">Thời gian ân hạn</label>
+            <label lang="pl-PL">Okres karencji</label>
+            <defaultValue>7</defaultValue>
+            <min>0</min>
+            <max>365</max>
+            <helpText>Days after the due date during which an unpaid subscription stays active. Then it is suspended.</helpText>
+            <helpText lang="it-IT">Giorni dopo la scadenza in cui un abbonamento non pagato resta attivo. Poi viene sospeso.</helpText>
+            <helpText lang="fr-FR">Jours après l'échéance pendant lesquels un abonnement impayé reste actif. Ensuite, il est suspendu.</helpText>
+            <helpText lang="de-DE">Tage nach dem Fälligkeitsdatum, in denen ein unbezahltes Abonnement aktiv bleibt. Danach wird es pausiert.</helpText>
+            <helpText lang="es-ES">Días después del vencimiento durante los que una suscripción no pagada sigue activa. Después se suspende.</helpText>
+            <helpText lang="pt-BR">Dias após o vencimento em que uma assinatura não paga continua ativa. Depois ela é suspensa.</helpText>
+            <helpText lang="ru-RU">Сколько дней после даты платежа неоплаченная подписка остаётся активной. Затем она приостанавливается.</helpText>
+            <helpText lang="zh-CN">到期日后未付款订阅仍保持有效的天数，之后将暂停。</helpText>
+            <helpText lang="ja-JP">未払いのサブスクリプションが支払期日後も有効なままの日数です。その後、停止されます。</helpText>
+            <helpText lang="hi-IN">नियत तारीख के बाद के दिन, जिनके दौरान बिना पेमेंट वाला सब्सक्रिप्शन सक्रिय रहता है। इसके बाद वह निलंबित हो जाता है।</helpText>
+            <helpText lang="ko-KR">결제 기한 후 미결제 구독이 활성 상태로 유지되는 일수입니다. 이후 일시 중지됩니다.</helpText>
+            <helpText lang="tr-TR">Vade tarihinden sonra ödenmemiş bir aboneliğin aktif kaldığı gün sayısı. Ardından askıya alınır.</helpText>
+            <helpText lang="id-ID">Jumlah hari setelah jatuh tempo saat langganan yang belum dibayar tetap aktif. Setelah itu langganan ditangguhkan.</helpText>
+            <helpText lang="ar-SA">عدد الأيام بعد تاريخ الاستحقاق التي يبقى خلالها الاشتراك غير المدفوع نشطًا. بعدها يتم تعليقه.</helpText>
+            <helpText lang="vi-VN">Số ngày sau ngày đến hạn mà gói đăng ký chưa thanh toán vẫn còn hiệu lực. Sau đó gói bị tạm ngưng.</helpText>
+            <helpText lang="pl-PL">Dni po terminie płatności, przez które nieopłacona subskrypcja pozostaje aktywna. Potem zostaje zawieszona.</helpText>
+        </input-field>
+
+        <input-field type="int">
+            <name>expireDays</name>
+            <label>Expiry</label>
+            <label lang="it-IT">Scadenza</label>
+            <label lang="fr-FR">Expiration</label>
+            <label lang="de-DE">Ablauf</label>
+            <label lang="es-ES">Caducidad</label>
+            <label lang="pt-BR">Expiração</label>
+            <label lang="ru-RU">Истечение</label>
+            <label lang="zh-CN">过期</label>
+            <label lang="ja-JP">期限切れ</label>
+            <label lang="hi-IN">समाप्ति</label>
+            <label lang="ko-KR">만료</label>
+            <label lang="tr-TR">Sona erme</label>
+            <label lang="id-ID">Kedaluwarsa</label>
+            <label lang="ar-SA">انتهاء الصلاحية</label>
+            <label lang="vi-VN">Hết hạn</label>
+            <label lang="pl-PL">Wygaśnięcie</label>
+            <defaultValue>14</defaultValue>
+            <min>0</min>
+            <max>365</max>
+            <helpText>Days after the suspension: if the renewal is still unpaid, the subscription expires and the renewal order is cancelled.</helpText>
+            <helpText lang="it-IT">Giorni dopo la sospensione: se il rinnovo non è ancora pagato, l'abbonamento scade e l'ordine di rinnovo viene annullato.</helpText>
+            <helpText lang="fr-FR">Jours après la suspension : si le renouvellement est toujours impayé, l'abonnement expire et la commande de renouvellement est annulée.</helpText>
+            <helpText lang="de-DE">Tage nach der Pausierung: Ist die Verlängerung dann noch unbezahlt, läuft das Abonnement ab und die Verlängerungsbestellung wird storniert.</helpText>
+            <helpText lang="es-ES">Días después de la suspensión: si la renovación sigue sin pagarse, la suscripción caduca y el pedido de renovación se cancela.</helpText>
+            <helpText lang="pt-BR">Dias após a suspensão: se a renovação ainda não tiver sido paga, a assinatura expira e o pedido de renovação é cancelado.</helpText>
+            <helpText lang="ru-RU">Дни после приостановки: если продление всё ещё не оплачено, подписка истекает, а заказ на продление отменяется.</helpText>
+            <helpText lang="zh-CN">暂停后的天数：如果续订仍未付款，订阅将过期，续订订单将被取消。</helpText>
+            <helpText lang="ja-JP">停止後の日数です。更新がまだ未払いの場合、サブスクリプションは期限切れになり、更新注文はキャンセルされます。</helpText>
+            <helpText lang="hi-IN">निलंबन के बाद के दिन: अगर रिन्यूअल का पेमेंट तब भी नहीं हुआ, तो सब्सक्रिप्शन समाप्त हो जाता है और रिन्यूअल ऑर्डर रद्द हो जाता है।</helpText>
+            <helpText lang="ko-KR">일시 중지 후 일수: 갱신이 여전히 미결제이면 구독이 만료되고 갱신 주문이 취소됩니다.</helpText>
+            <helpText lang="tr-TR">Askıya almadan sonraki gün sayısı: yenileme hâlâ ödenmemişse abonelik sona erer ve yenileme siparişi iptal edilir.</helpText>
+            <helpText lang="id-ID">Hari setelah penangguhan: jika perpanjangan masih belum dibayar, langganan kedaluwarsa dan pesanan perpanjangan dibatalkan.</helpText>
+            <helpText lang="ar-SA">الأيام بعد التعليق: إذا بقي التجديد غير مدفوع، تنتهي صلاحية الاشتراك ويُلغى طلب التجديد.</helpText>
+            <helpText lang="vi-VN">Số ngày sau khi tạm ngưng: nếu vẫn chưa thanh toán gia hạn, gói đăng ký hết hạn và đơn gia hạn bị hủy.</helpText>
+            <helpText lang="pl-PL">Dni po zawieszeniu: jeśli odnowienie nadal nie jest opłacone, subskrypcja wygasa, a zamówienie odnowienia zostaje anulowane.</helpText>
+        </input-field>
+    </card>
+</config>

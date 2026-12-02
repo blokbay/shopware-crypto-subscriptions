@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "加密货币订阅",
+            "empty": "你还没有加密货币订阅。"
+        },
+        "col": {
+            "subscription": "订阅",
+            "status": "状态",
+            "next": "下次付款",
+            "actions": "操作"
+        },
+        "payments": "付款：第 %done% 次，共 %total% 次",
+        "activeUntil": "有效期至 %date%",
+        "payNow": "立即付款",
+        "cancel": "取消",
+        "cancelConfirm": "要取消此订阅吗？",
+        "cannotChange": "此订阅无法更改。",
+        "cancelledUntil": "订阅已取消，将保持有效至 %date%。",
+        "cancelled": "订阅已取消。",
+        "status": {
+            "pending": "待处理",
+            "active": "有效",
+            "suspended": "已暂停",
+            "pending-cancel": "待取消",
+            "cancelled": "已取消",
+            "expired": "已过期",
+            "ended": "已结束"
+        },
+        "period": {
+            "week": "每周",
+            "month": "每月",
+            "year": "每年"
+        },
+        "amountPeriod": "%period% %amount%",
+        "linkInvalid": "此付款链接无效。",
+        "createFailed": "无法创建加密货币付款。请几分钟后重试。",
+        "productNote": "常规价格在注册时支付，之后每个周期支付一次，付款链接通过电子邮件发送。",
+        "productLength": "付款次数：%count%",
+        "checkoutNote": "使用加密货币付款（USDT、USDC、ETH、BTC 或 SOL）。续订通过电子邮件发送的链接支付：不会自动扣款。",
+        "renewal": "续订",
+        "return": {
+            "paid": "已收到付款。谢谢！",
+            "pending": "您的付款正在区块链上确认，可能需要几分钟。",
+            "cancelled": "付款未完成。您可以随时通过邮件中的链接付款。"
+        },
+        "mail": {
+            "invoice": {
+                "subject": "你的订阅续订：%product%",
+                "title": "你的订阅即将续订",
+                "body": "你的 %product% 订阅将于 %date% 续订。金额：%amount%。点击下方按钮，用 USDT、USDC 或其他币种从你的钱包或交易所付款。不会自动扣款。"
+            },
+            "reminder": {
+                "subject": "提醒：%product% 的续订待付款",
+                "title": "你的续订正在等待付款",
+                "body": "%product% 的续订已于 %date% 到期，尚未付款。金额：%amount%。请在 %payBy% 前付款以保持订阅有效。"
+            },
+            "suspended": {
+                "subject": "你的订阅已暂停：%product%",
+                "title": "订阅已暂停",
+                "body": "我们未收到续订付款，因此你的 %product% 订阅已暂停。立即付款即可马上恢复。如未付款，订阅将于 %date% 过期。"
+            },
+            "expired": {
+                "subject": "你的订阅已过期：%product%",
+                "title": "订阅已过期",
+                "body": "由于续订未付款，你的 %product% 订阅已过期。你可以随时在商店重新订阅。"
+            },
+            "account": "你可以在账户中查看和取消订阅："
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "加密货币订阅需要客户账户：请登录或创建账户（不能以访客身份）。",
+        "blokbay-subscription-payment": "加密货币订阅只能用加密货币支付：请选择加密货币支付方式。"
+    },
+    "checkout": {
+        "blokbay-subscription-account": "加密货币订阅需要客户账户：请登录或创建账户（不能以访客身份）。",
+        "blokbay-subscription-payment": "加密货币订阅只能用加密货币支付：请选择加密货币支付方式。"
+    }
+}

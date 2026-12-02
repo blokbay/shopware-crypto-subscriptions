@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Langganan kripto",
+        "intro": "Di setiap perpanjangan, pesanan perpanjangan dibuat dan pelanggan menerima tautan pembayaran lewat email. Langganan yang belum dibayar ditangguhkan setelah masa tenggang dan kemudian kedaluwarsa.",
+        "empty": "Belum ada langganan kripto.",
+        "col": {
+            "subscription": "Langganan",
+            "customer": "Pelanggan",
+            "status": "Status",
+            "amount": "Jumlah",
+            "next": "Pembayaran berikutnya",
+            "renewal": "Buka perpanjangan",
+            "actions": "Tindakan"
+        },
+        "payments": "Pembayaran: {done} dari {total}",
+        "untilCancelled": "Sampai dibatalkan",
+        "sendLink": "Kirim tautan pembayaran sekarang",
+        "linkSent": "Tautan pembayaran telah dikirim ke pelanggan.",
+        "cancel": "Batalkan",
+        "cancelConfirm": "Batalkan langganan ini?",
+        "cancelled": "Langganan dibatalkan.",
+        "cannotChange": "Langganan ini tidak dapat diubah.",
+        "status": {
+            "pending": "Tertunda",
+            "active": "Aktif",
+            "suspended": "Ditangguhkan",
+            "pending-cancel": "Menunggu pembatalan",
+            "cancelled": "Dibatalkan",
+            "expired": "Kedaluwarsa",
+            "ended": "Berakhir"
+        },
+        "period": {
+            "week": "setiap minggu",
+            "month": "setiap bulan",
+            "year": "setiap tahun"
+        },
+        "error": "Terjadi kesalahan. Silakan coba lagi.",
+        "refresh": "Muat ulang"
+    }
+}

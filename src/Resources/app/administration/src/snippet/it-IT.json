@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Abbonamenti in crypto",
+        "intro": "A ogni rinnovo viene creato un ordine di rinnovo e il cliente riceve il link di pagamento per email. Gli abbonamenti non pagati vengono sospesi dopo il periodo di tolleranza e scadono in seguito.",
+        "empty": "Ancora nessun abbonamento in crypto.",
+        "col": {
+            "subscription": "Abbonamento",
+            "customer": "Cliente",
+            "status": "Stato",
+            "amount": "Importo",
+            "next": "Prossimo pagamento",
+            "renewal": "Apri il rinnovo",
+            "actions": "Azioni"
+        },
+        "payments": "Pagamenti: {done} di {total}",
+        "untilCancelled": "Fino all'annullamento",
+        "sendLink": "Invia ora il link di pagamento",
+        "linkSent": "Link di pagamento inviato al cliente.",
+        "cancel": "Annulla",
+        "cancelConfirm": "Annullare questo abbonamento?",
+        "cancelled": "Abbonamento annullato.",
+        "cannotChange": "Questo abbonamento non può essere modificato.",
+        "status": {
+            "pending": "In attesa",
+            "active": "Attivo",
+            "suspended": "Sospeso",
+            "pending-cancel": "In annullamento",
+            "cancelled": "Annullato",
+            "expired": "Scaduto",
+            "ended": "Terminato"
+        },
+        "period": {
+            "week": "ogni settimana",
+            "month": "ogni mese",
+            "year": "ogni anno"
+        },
+        "error": "Qualcosa non ha funzionato. Riprova.",
+        "refresh": "Aggiorna"
+    }
+}

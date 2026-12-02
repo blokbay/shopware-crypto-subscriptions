@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "暗号資産サブスクリプション",
+        "intro": "更新のたびに更新注文が作成され、顧客はメールで支払いリンクを受け取ります。未払いのサブスクリプションは猶予期間の後に停止され、その後期限切れになります。",
+        "empty": "暗号資産サブスクリプションはまだありません。",
+        "col": {
+            "subscription": "サブスクリプション",
+            "customer": "顧客",
+            "status": "ステータス",
+            "amount": "金額",
+            "next": "次回の支払い",
+            "renewal": "更新を開く",
+            "actions": "操作"
+        },
+        "payments": "支払い: {total} 回中 {done} 回目",
+        "untilCancelled": "キャンセルまで",
+        "sendLink": "今すぐ支払いリンクを送信",
+        "linkSent": "顧客に支払いリンクを送信しました。",
+        "cancel": "キャンセル",
+        "cancelConfirm": "このサブスクリプションをキャンセルしますか？",
+        "cancelled": "サブスクリプションをキャンセルしました。",
+        "cannotChange": "このサブスクリプションは変更できません。",
+        "status": {
+            "pending": "保留中",
+            "active": "有効",
+            "suspended": "停止中",
+            "pending-cancel": "キャンセル予定",
+            "cancelled": "キャンセル済み",
+            "expired": "期限切れ",
+            "ended": "終了"
+        },
+        "period": {
+            "week": "毎週",
+            "month": "毎月",
+            "year": "毎年"
+        },
+        "error": "問題が発生しました。もう一度お試しください。",
+        "refresh": "更新"
+    }
+}

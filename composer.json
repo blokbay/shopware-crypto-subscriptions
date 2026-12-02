@@ -1,0 +1,87 @@
+{
+    "name": "blokbay/shopware-subscriptions",
+    "description": "Weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL straight to your wallet. Each renewal is a payment link by email: nothing is charged automatically.",
+    "version": "1.0.0",
+    "type": "shopware-platform-plugin",
+    "keywords": [
+        "shopware",
+        "shopware6",
+        "crypto subscriptions",
+        "recurring payments",
+        "crypto payments",
+        "usdt",
+        "usdc",
+        "bitcoin",
+        "ethereum",
+        "stablecoin",
+        "non-custodial",
+        "blokbay"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Blokbay",
+            "homepage": "https://blokbay.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "shopware/core": "~6.7.0",
+        "shopware/storefront": "~6.7.0",
+        "blokbay/shopware-payment": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blokbay\\Subscriptions\\": "src/"
+        }
+    },
+    "extra": {
+        "shopware-plugin-class": "Blokbay\\Subscriptions\\BlokbaySubscriptions",
+        "plugin-icon": "src/Resources/config/plugin.png",
+        "copyright": "(c) Blokbay",
+        "label": {
+            "en-GB": "Blokbay Crypto Subscriptions",
+            "it-IT": "Blokbay: Abbonamenti in crypto",
+            "fr-FR": "Blokbay: Abonnements en crypto",
+            "de-DE": "Blokbay: Krypto-Abonnements",
+            "es-ES": "Blokbay: Suscripciones en cripto",
+            "pt-BR": "Blokbay: Assinaturas em cripto",
+            "ru-RU": "Blokbay: Криптоподписки",
+            "zh-CN": "Blokbay: 加密货币订阅",
+            "ja-JP": "Blokbay: 暗号資産サブスクリプション",
+            "hi-IN": "Blokbay: क्रिप्टो सब्सक्रिप्शन",
+            "ko-KR": "Blokbay: 암호화폐 구독",
+            "tr-TR": "Blokbay: Kripto abonelikler",
+            "id-ID": "Blokbay: Langganan kripto",
+            "ar-SA": "Blokbay: اشتراكات العملات المشفرة",
+            "vi-VN": "Blokbay: Gói đăng ký crypto",
+            "pl-PL": "Blokbay: Subskrypcje krypto"
+        },
+        "description": {
+            "en-GB": "Weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL straight to your wallet. Each renewal is a payment link by email: nothing is charged automatically.",
+            "it-IT": "A ogni rinnovo viene creato un ordine di rinnovo e il cliente riceve il link di pagamento per email. Gli abbonamenti non pagati vengono sospesi dopo il periodo di tolleranza e scadono in seguito.",
+            "fr-FR": "À chaque renouvellement, une commande de renouvellement est créée et le client reçoit le lien de paiement par e-mail. Les abonnements impayés sont suspendus après le délai de grâce, puis expirent.",
+            "de-DE": "Wöchentliche, monatliche oder jährliche Abos mit USDT, USDC, ETH, BTC oder SOL direkt ins eigene Wallet. Jede Verlängerung ist ein Zahlungslink per E-Mail, keine Abbuchung.",
+            "es-ES": "En cada renovación se crea un pedido de renovación y el cliente recibe el enlace de pago por email. Las suscripciones no pagadas se suspenden tras el periodo de gracia y caducan más tarde.",
+            "pt-BR": "A cada renovação é criado um pedido de renovação e o cliente recebe o link de pagamento por e-mail. Assinaturas não pagas são suspensas após o período de carência e expiram depois.",
+            "ru-RU": "При каждом продлении создаётся заказ на продление, и клиент получает ссылку на оплату по email. Неоплаченные подписки приостанавливаются после льготного периода, а затем истекают.",
+            "zh-CN": "每次续订都会创建一个续订订单，客户会通过电子邮件收到付款链接。未付款的订阅在宽限期后暂停，之后过期。",
+            "ja-JP": "更新のたびに更新注文が作成され、顧客はメールで支払いリンクを受け取ります。未払いのサブスクリプションは猶予期間の後に停止され、その後期限切れになります。",
+            "hi-IN": "हर रिन्यूअल पर एक रिन्यूअल ऑर्डर बनता है और ग्राहक को ईमेल से पेमेंट लिंक मिलता है। बिना पेमेंट वाले सब्सक्रिप्शन ग्रेस पीरियड के बाद निलंबित हो जाते हैं और बाद में समाप्त हो जाते हैं।",
+            "ko-KR": "갱신할 때마다 갱신 주문이 생성되고 고객은 이메일로 결제 링크를 받습니다. 미결제 구독은 유예 기간 후 일시 중지되고 이후 만료됩니다.",
+            "tr-TR": "Her yenilemede bir yenileme siparişi oluşturulur ve müşteri ödeme bağlantısını e-postayla alır. Ödenmeyen abonelikler ek süreden sonra askıya alınır ve daha sonra sona erer.",
+            "id-ID": "Di setiap perpanjangan, pesanan perpanjangan dibuat dan pelanggan menerima tautan pembayaran lewat email. Langganan yang belum dibayar ditangguhkan setelah masa tenggang dan kemudian kedaluwarsa.",
+            "ar-SA": "عند كل تجديد يتم إنشاء طلب تجديد ويتلقى العميل رابط الدفع بالبريد الإلكتروني. يتم تعليق الاشتراكات غير المدفوعة بعد فترة السماح وتنتهي صلاحيتها لاحقًا.",
+            "vi-VN": "Mỗi lần gia hạn, một đơn gia hạn được tạo và khách hàng nhận liên kết thanh toán qua email. Gói đăng ký chưa thanh toán sẽ bị tạm ngưng sau thời gian ân hạn và hết hạn sau đó.",
+            "pl-PL": "Przy każdym odnowieniu tworzone jest zamówienie odnowienia, a klient otrzymuje e-mailem link do płatności. Nieopłacone subskrypcje są zawieszane po okresie karencji, a później wygasają."
+        },
+        "manufacturerLink": {
+            "en-GB": "https://blokbay.com",
+            "de-DE": "https://blokbay.com"
+        },
+        "supportLink": {
+            "en-GB": "https://blokbay.com/docs/api",
+            "de-DE": "https://blokbay.com/docs/api"
+        }
+    }
+}

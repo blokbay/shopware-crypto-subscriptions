@@ -1,0 +1,40 @@
+{
+    "blokbay-subscriptions": {
+        "title": "Crypto subscriptions",
+        "intro": "At every renewal a renewal order is created and the customer receives the payment link by email. Unpaid subscriptions are suspended after the grace period and expire later.",
+        "empty": "No crypto subscriptions yet.",
+        "col": {
+            "subscription": "Subscription",
+            "customer": "Customer",
+            "status": "Status",
+            "amount": "Amount",
+            "next": "Next payment",
+            "renewal": "Open renewal",
+            "actions": "Actions"
+        },
+        "payments": "Payments: {done} of {total}",
+        "untilCancelled": "Until cancelled",
+        "sendLink": "Send payment link now",
+        "linkSent": "Payment link sent to the customer.",
+        "cancel": "Cancel",
+        "cancelConfirm": "Cancel this subscription?",
+        "cancelled": "Subscription cancelled.",
+        "cannotChange": "This subscription cannot be changed.",
+        "status": {
+            "pending": "Pending",
+            "active": "Active",
+            "suspended": "Suspended",
+            "pending-cancel": "Pending cancellation",
+            "cancelled": "Cancelled",
+            "expired": "Expired",
+            "ended": "Ended"
+        },
+        "period": {
+            "week": "every week",
+            "month": "every month",
+            "year": "every year"
+        },
+        "error": "Something went wrong. Please try again.",
+        "refresh": "Refresh"
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "blokbaySubscriptions": {
+        "account": {
+            "title": "Langganan kripto",
+            "empty": "Kamu belum punya langganan kripto."
+        },
+        "col": {
+            "subscription": "Langganan",
+            "status": "Status",
+            "next": "Pembayaran berikutnya",
+            "actions": "Tindakan"
+        },
+        "payments": "Pembayaran: %done% dari %total%",
+        "activeUntil": "Aktif hingga %date%",
+        "payNow": "Bayar sekarang",
+        "cancel": "Batalkan",
+        "cancelConfirm": "Batalkan langganan ini?",
+        "cannotChange": "Langganan ini tidak dapat diubah.",
+        "cancelledUntil": "Langganan dibatalkan. Langganan tetap aktif hingga %date%.",
+        "cancelled": "Langganan dibatalkan.",
+        "status": {
+            "pending": "Tertunda",
+            "active": "Aktif",
+            "suspended": "Ditangguhkan",
+            "pending-cancel": "Menunggu pembatalan",
+            "cancelled": "Dibatalkan",
+            "expired": "Kedaluwarsa",
+            "ended": "Berakhir"
+        },
+        "period": {
+            "week": "setiap minggu",
+            "month": "setiap bulan",
+            "year": "setiap tahun"
+        },
+        "amountPeriod": "%amount% %period%",
+        "linkInvalid": "Tautan pembayaran ini tidak valid.",
+        "createFailed": "Pembayaran kripto tidak dapat dibuat. Silakan coba lagi dalam beberapa menit.",
+        "productNote": "Harga reguler dibayar saat mendaftar lalu sekali setiap periode, dengan tautan pembayaran kripto yang dikirim lewat email.",
+        "productLength": "Jumlah pembayaran: %count%",
+        "checkoutNote": "Bayar dengan kripto (USDT, USDC, ETH, BTC, atau SOL). Perpanjangan dibayar dengan tautan yang dikirim lewat email: tidak ada tagihan otomatis.",
+        "renewal": "Perpanjangan",
+        "return": {
+            "paid": "Pembayaran diterima. Terima kasih!",
+            "pending": "Pembayaran Anda sedang dikonfirmasi di blockchain. Ini bisa memakan waktu beberapa menit.",
+            "cancelled": "Pembayaran belum selesai. Anda dapat membayar kapan saja melalui tautan di email."
+        },
+        "mail": {
+            "invoice": {
+                "subject": "Perpanjangan langganan kamu: %product%",
+                "title": "Langganan kamu akan segera diperpanjang",
+                "body": "Langganan kamu untuk %product% diperpanjang pada %date%. Jumlah: %amount%. Bayar dengan tombol di bawah menggunakan USDT, USDC, atau koin lain, dari dompet kamu atau exchange. Tidak ada tagihan otomatis."
+            },
+            "reminder": {
+                "subject": "Pengingat: perpanjangan %product% belum dibayar",
+                "title": "Perpanjangan kamu menunggu pembayaran",
+                "body": "Perpanjangan %product% jatuh tempo pada %date% dan belum dibayar. Jumlah: %amount%. Bayar sebelum %payBy% agar langganan kamu tetap aktif."
+            },
+            "suspended": {
+                "subject": "Langganan kamu ditangguhkan: %product%",
+                "title": "Langganan ditangguhkan",
+                "body": "Kami belum menerima pembayaran perpanjangan, jadi langganan kamu untuk %product% ditangguhkan. Bayar sekarang untuk langsung mengaktifkannya kembali. Tanpa pembayaran, langganan kedaluwarsa pada %date%."
+            },
+            "expired": {
+                "subject": "Langganan kamu telah kedaluwarsa: %product%",
+                "title": "Langganan kedaluwarsa",
+                "body": "Langganan kamu untuk %product% telah kedaluwarsa karena perpanjangan tidak dibayar. Kamu bisa berlangganan lagi dari toko kapan saja."
+            },
+            "account": "Kamu bisa melihat dan membatalkan langganan di akun kamu:"
+        }
+    },
+    "error": {
+        "blokbay-subscription-account": "Langganan kripto memerlukan akun pelanggan: silakan masuk atau buat akun (bukan sebagai tamu).",
+        "blokbay-subscription-payment": "Langganan kripto hanya dapat dibayar dengan kripto: silakan pilih metode pembayaran kripto."
+    },
+    "checkout": {
+        "blokbay-subscription-account": "Langganan kripto memerlukan akun pelanggan: silakan masuk atau buat akun (bukan sebagai tamu).",
+        "blokbay-subscription-payment": "Langganan kripto hanya dapat dibayar dengan kripto: silakan pilih metode pembayaran kripto."
+    }
+}

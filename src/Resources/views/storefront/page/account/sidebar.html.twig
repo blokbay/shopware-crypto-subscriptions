@@ -1,0 +1,13 @@
+{% sw_extends '@Storefront/storefront/page/account/sidebar.html.twig' %}
+
+{% block page_account_sidebar_link_orders %}
+    {{ parent() }}
+    {% if context.customer and not context.customer.guest %}
+        <a href="{{ path('frontend.account.blokbay.subscriptions') }}"
+           title="{{ 'blokbaySubscriptions.account.title'|trans|striptags }}"
+           class="list-group-item list-group-item-action account-aside-item{% if activeRoute is same as('frontend.account.blokbay.subscriptions') %} is-active{% endif %}"
+           {% if activeRoute is same as('frontend.account.blokbay.subscriptions') %} aria-current="page"{% endif %}>
+            {{ 'blokbaySubscriptions.account.title'|trans|sw_sanitize }}
+        </a>
+    {% endif %}
+{% endblock %}
