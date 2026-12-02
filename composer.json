@@ -1,6 +1,6 @@
 {
     "name": "blokbay/shopware-subscriptions",
-    "description": "Crypto subscriptions for Shopware 6 by Blokbay, a decentralized crypto payment gateway: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL straight to your own wallet.",
+    "description": "Decentralized Crypto Payment Gateway. Crypto subscriptions for Shopware 6 by Blokbay, a decentralized crypto payment gateway: weekly, monthly or yearly plans paid in USDT, USDC, ETH, BTC or SOL straight to your own wallet.",
     "version": "1.1.0",
     "type": "shopware-platform-plugin",
     "keywords": [
