@@ -2,6 +2,28 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
     <card>
+        <title>Connect with Blokbay</title>
+            <title lang="it-IT">Collega con Blokbay</title>
+            <title lang="fr-FR">Connexion à Blokbay</title>
+            <title lang="de-DE">Verbindung mit Blokbay</title>
+            <title lang="es-ES">Conexión con Blokbay</title>
+            <title lang="pt-BR">Conexão com a Blokbay</title>
+            <title lang="ru-RU">Подключение к Blokbay</title>
+            <title lang="zh-CN">连接 Blokbay</title>
+            <title lang="ja-JP">Blokbay と連携</title>
+            <title lang="hi-IN">Blokbay से कनेक्ट करें</title>
+            <title lang="ko-KR">Blokbay 연결</title>
+            <title lang="tr-TR">Blokbay bağlantısı</title>
+            <title lang="id-ID">Hubungkan dengan Blokbay</title>
+            <title lang="ar-SA">الربط مع Blokbay</title>
+            <title lang="vi-VN">Kết nối với Blokbay</title>
+            <title lang="pl-PL">Połączenie z Blokbay</title>
+
+        <component name="blokbay-connect-panel">
+            <name>connectPanel</name>
+        </component>
+    </card>
+    <card>
         <title>Renewals</title>
             <title lang="it-IT">Rinnovi</title>
             <title lang="fr-FR">Renouvellements</title>
